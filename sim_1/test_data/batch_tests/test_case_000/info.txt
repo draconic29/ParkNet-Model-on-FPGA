@@ -1,0 +1,4 @@
+Test Case: 0
+Source Image: C:\Users\tiend\Downloads\PKLot\valid\Empty\Sunny_2012-12-26_2012-12-26_15_20_11#004.jpg
+Expected Prediction: 0
+Scores: [3.222781181335449, -1.832561731338501]

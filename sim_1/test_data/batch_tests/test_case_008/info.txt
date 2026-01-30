@@ -1,0 +1,4 @@
+Test Case: 8
+Source Image: C:\Users\tiend\Downloads\PKLot\valid\Occupied\Rainy_2013-01-21_2013-01-21_09_55_05#002.jpg
+Expected Prediction: 1
+Scores: [-14.85007095336914, 8.594082832336426]

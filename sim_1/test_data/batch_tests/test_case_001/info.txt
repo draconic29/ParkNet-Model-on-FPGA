@@ -1,0 +1,4 @@
+Test Case: 1
+Source Image: C:\Users\tiend\Downloads\PKLot\valid\Empty\Cloudy_2013-01-15_2013-01-15_14_06_50#026.jpg
+Expected Prediction: 0
+Scores: [5.497685432434082, -2.4012880325317383]

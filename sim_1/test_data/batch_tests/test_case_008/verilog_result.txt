@@ -1,0 +1,3 @@
+Score Class 0: -30
+Score Class 1: 24
+Predicted Class: 1
